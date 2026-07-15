@@ -31,11 +31,11 @@ def main():
 
     # Create the webview window
     window = webview.create_window(
-        "Python Webview GUI", url=html_file, js_api=api, width=800, height=600
+        "Python Webview GUI", url="http://localhost", js_api=api, width=800, height=600
     )
 
     # Start the webview
-    webview.start()
+    webview.start(gui="qt")
 
 
 if __name__ == "__main__":
